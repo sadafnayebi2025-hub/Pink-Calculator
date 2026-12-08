@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>ماشین حساب صورتی</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <div class="decor decor-one" aria-hidden="true">✦</div>
+    <div class="decor decor-two" aria-hidden="true">♡</div>
+    <section class="calculator" aria-label="ماشین حساب">
+      <header class="calculator-header">
+        <div>
+          <p class="eyebrow">A LITTLE BIT OF MAGIC</p>
+          <h1>ماشین حساب من</h1>
+        </div>
+        <span class="header-heart" aria-hidden="true">♡</span>
+      </header>
+
+      <section class="display" aria-live="polite" aria-atomic="true">
+        <p class="previous-operand" id="previous-operand"></p>
+        <p class="current-operand" id="current-operand">0</p>
+      </section>
+
+      <section class="keys" aria-label="کلیدهای ماشین حساب">
+        <button class="key key-function" data-action="clear" type="button">AC</button>
+        <button class="key key-function" data-action="sign" type="button">+/−</button>
+        <button class="key key-function" data-action="percent" type="button">%</button>
+        <button class="key key-operator" data-operator="÷" type="button" aria-label="تقسیم">÷</button>
+
+        <button class="key" data-number="7" type="button">7</button>
+        <button class="key" data-number="8" type="button">8</button>
+        <button class="key" data-number="9" type="button">9</button>
+        <button class="key key-operator" data-operator="×" type="button" aria-label="ضرب">×</button>
+
+        <button class="key" data-number="4" type="button">4</button>
+        <button class="key" data-number="5" type="button">5</button>
+        <button class="key" data-number="6" type="button">6</button>
+        <button class="key key-operator" data-operator="−" type="button" aria-label="تفریق">−</button>
+
+        <button class="key" data-number="1" type="button">1</button>
+        <button class="key" data-number="2" type="button">2</button>
+        <button class="key" data-number="3" type="button">3</button>
+        <button class="key key-operator" data-operator="+" type="button" aria-label="جمع">+</button>
+
+        <button class="key key-function" data-action="backspace" type="button" aria-label="پاک کردن رقم آخر">⌫</button>
+        <button class="key key-zero" data-number="0" type="button">0</button>
+        <button class="key" data-action="decimal" type="button">.</button>
+        <button class="key key-equals" data-action="equals" type="button">=</button>
+      </section>
+      <footer class="calculator-footer">made with <span>♥</span> & a little code</footer>
+    </section>
+    <p class="page-note">حساب و کتاب، با چاشنی صورتی 🎀</p>
+  </main>
+</body>
+</html>
